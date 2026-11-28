@@ -44,6 +44,7 @@
             lstNotlar.Name = "lstNotlar";
             lstNotlar.Size = new Size(150, 624);
             lstNotlar.TabIndex = 0;
+            lstNotlar.SelectedIndexChanged += lstNotlar_SelectedIndexChanged;
             // 
             // txtBaslik
             // 
@@ -51,6 +52,7 @@
             txtBaslik.Name = "txtBaslik";
             txtBaslik.Size = new Size(481, 27);
             txtBaslik.TabIndex = 1;
+            txtBaslik.TextChanged += txtBaslik_TextChanged;
             // 
             // rtbIcerik
             // 
@@ -79,6 +81,7 @@
             btnDuzenle.TabIndex = 4;
             btnDuzenle.Text = "Düzenle";
             btnDuzenle.UseVisualStyleBackColor = true;
+            btnDuzenle.Click += btnDuzenle_Click;
             // 
             // btnSil
             // 
@@ -88,6 +91,7 @@
             btnSil.TabIndex = 5;
             btnSil.Text = "Sil";
             btnSil.UseVisualStyleBackColor = true;
+            btnSil.Click += btnSil_Click;
             // 
             // btnDisaAktar
             // 
@@ -97,6 +101,7 @@
             btnDisaAktar.TabIndex = 6;
             btnDisaAktar.Text = "TXT Dışa Aktar";
             btnDisaAktar.UseVisualStyleBackColor = true;
+            btnDisaAktar.Click += btnDisaAktar_Click;
             // 
             // Form1
             // 
@@ -112,6 +117,7 @@
             Controls.Add(lstNotlar);
             Name = "Form1";
             Text = "Form1";
+            Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
         }
