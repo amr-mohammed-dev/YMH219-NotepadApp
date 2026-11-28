@@ -6,5 +6,15 @@ namespace YMH219_NotepadApp
         {
             InitializeComponent();
         }
+
+        private void rtbIcerik_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnEkle_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

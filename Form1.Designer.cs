@@ -28,12 +28,102 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
+            lstNotlar = new ListBox();
+            txtBaslik = new TextBox();
+            rtbIcerik = new RichTextBox();
+            btnEkle = new Button();
+            btnDuzenle = new Button();
+            btnSil = new Button();
+            btnDisaAktar = new Button();
+            SuspendLayout();
+            // 
+            // lstNotlar
+            // 
+            lstNotlar.FormattingEnabled = true;
+            lstNotlar.Location = new Point(1, 1);
+            lstNotlar.Name = "lstNotlar";
+            lstNotlar.Size = new Size(150, 624);
+            lstNotlar.TabIndex = 0;
+            // 
+            // txtBaslik
+            // 
+            txtBaslik.Location = new Point(144, 1);
+            txtBaslik.Name = "txtBaslik";
+            txtBaslik.Size = new Size(481, 27);
+            txtBaslik.TabIndex = 1;
+            // 
+            // rtbIcerik
+            // 
+            rtbIcerik.Location = new Point(144, 26);
+            rtbIcerik.Name = "rtbIcerik";
+            rtbIcerik.Size = new Size(469, 599);
+            rtbIcerik.TabIndex = 2;
+            rtbIcerik.Text = "";
+            rtbIcerik.TextChanged += rtbIcerik_TextChanged;
+            // 
+            // btnEkle
+            // 
+            btnEkle.Location = new Point(472, 622);
+            btnEkle.Name = "btnEkle";
+            btnEkle.Size = new Size(153, 29);
+            btnEkle.TabIndex = 3;
+            btnEkle.Text = "Ekle";
+            btnEkle.UseVisualStyleBackColor = true;
+            btnEkle.Click += btnEkle_Click;
+            // 
+            // btnDuzenle
+            // 
+            btnDuzenle.Location = new Point(344, 622);
+            btnDuzenle.Name = "btnDuzenle";
+            btnDuzenle.Size = new Size(132, 29);
+            btnDuzenle.TabIndex = 4;
+            btnDuzenle.Text = "Düzenle";
+            btnDuzenle.UseVisualStyleBackColor = true;
+            // 
+            // btnSil
+            // 
+            btnSil.Location = new Point(1, 622);
+            btnSil.Name = "btnSil";
+            btnSil.Size = new Size(117, 29);
+            btnSil.TabIndex = 5;
+            btnSil.Text = "Sil";
+            btnSil.UseVisualStyleBackColor = true;
+            // 
+            // btnDisaAktar
+            // 
+            btnDisaAktar.Location = new Point(113, 622);
+            btnDisaAktar.Name = "btnDisaAktar";
+            btnDisaAktar.Size = new Size(236, 29);
+            btnDisaAktar.TabIndex = 6;
+            btnDisaAktar.Text = "TXT Dışa Aktar";
+            btnDisaAktar.UseVisualStyleBackColor = true;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(800, 834);
+            Controls.Add(btnDisaAktar);
+            Controls.Add(btnSil);
+            Controls.Add(btnDuzenle);
+            Controls.Add(btnEkle);
+            Controls.Add(rtbIcerik);
+            Controls.Add(txtBaslik);
+            Controls.Add(lstNotlar);
+            Name = "Form1";
             Text = "Form1";
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private ListBox lstNotlar;
+        private TextBox txtBaslik;
+        private RichTextBox rtbIcerik;
+        private Button btnEkle;
+        private Button btnDuzenle;
+        private Button btnSil;
+        private Button btnDisaAktar;
     }
 }
