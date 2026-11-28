@@ -41,5 +41,6 @@ Ek bir NuGet paketi kullanılmamıştır.
 
 ## Öğrenci Bilgileri
 
-Ad Soyad: Amr Mohammed
-Öğrenci Numarası: 240541612
+**Ad Soyad:** Amr Mohammed
+
+**Öğrenci Numarası:** 240541612
